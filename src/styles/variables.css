@@ -1,0 +1,140 @@
+/* =====================================================
+   App Huerta - CSS Variables (Design Tokens)
+   Paleta de verdes naturales con modo oscuro
+   ===================================================== */
+
+:root {
+  /* Primary Green Palette */
+  --green-50: #e8f5e9;
+  --green-100: #c8e6c9;
+  --green-200: #a5d6a7;
+  --green-300: #81c784;
+  --green-400: #66bb6a;
+  --green-500: #4caf50;
+  --green-600: #43a047;
+  --green-700: #388e3c;
+  --green-800: #2e7d32;
+  --green-900: #1b5e20;
+
+  /* Neutral Palette */
+  --gray-50: #fafafa;
+  --gray-100: #f5f5f5;
+  --gray-200: #eeeeee;
+  --gray-300: #e0e0e0;
+  --gray-400: #bdbdbd;
+  --gray-500: #9e9e9e;
+  --gray-600: #757575;
+  --gray-700: #616161;
+  --gray-800: #424242;
+  --gray-900: #212121;
+
+  /* Semantic Colors */
+  --color-primary: #2e7d32;
+  --color-primary-hover: #1b5e20;
+  --color-primary-light: #43a047;
+  --color-primary-lighter: #66bb6a;
+  --color-primary-subtle: rgba(46, 125, 50, 0.12);
+  --color-primary-rgb: 46, 125, 50;
+
+  --color-success: #2e7d32;
+  --color-warning: #f57c00;
+  --color-danger: #d32f2f;
+  --color-info: #1976d2;
+
+  --color-success-bg: rgba(46, 125, 50, 0.12);
+  --color-warning-bg: rgba(245, 124, 0, 0.12);
+  --color-danger-bg: rgba(211, 47, 47, 0.12);
+  --color-info-bg: rgba(25, 118, 210, 0.12);
+
+  /* Background & Surface - Dark Theme */
+  --bg-primary: #0a1a0d;
+  --bg-secondary: #0f2413;
+  --bg-surface: #132e18;
+  --bg-surface-hover: #1a3d21;
+  --bg-surface-active: #1f4a27;
+  --bg-elevated: #173820;
+  --bg-overlay: rgba(0, 0, 0, 0.6);
+
+  /* Glass effect */
+  --glass-bg: rgba(19, 46, 24, 0.75);
+  --glass-border: rgba(102, 187, 106, 0.15);
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+
+  /* Text */
+  --text-primary: #e8f5e9;
+  --text-secondary: #a5d6a7;
+  --text-tertiary: #81c784;
+  --text-muted: #4a7a50;
+  --text-inverse: #0a1a0d;
+
+  /* Borders */
+  --border-subtle: rgba(102, 187, 106, 0.1);
+  --border-default: rgba(102, 187, 106, 0.2);
+  --border-strong: rgba(102, 187, 106, 0.35);
+  --border-focus: #66bb6a;
+  --border-radius-sm: 8px;
+  --border-radius-md: 12px;
+  --border-radius-lg: 16px;
+  --border-radius-xl: 24px;
+  --border-radius-full: 9999px;
+
+  /* Spacing */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+
+  /* Typography */
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.8125rem;
+  --font-size-md: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 2rem;
+  --font-size-4xl: 2.5rem;
+
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.75;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --shadow-xl: 0 16px 48px rgba(0, 0, 0, 0.4);
+  --shadow-glow: 0 0 20px rgba(46, 125, 50, 0.3);
+  --shadow-glow-strong: 0 0 40px rgba(46, 125, 50, 0.5);
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 400ms ease;
+  --transition-spring: 300ms cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* Z-index scale */
+  --z-base: 1;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-modal-backdrop: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+  --z-tooltip: 600;
+
+  /* Sidebar */
+  --sidebar-width: 260px;
+  --sidebar-collapsed-width: 72px;
+  --header-height: 64px;
+}

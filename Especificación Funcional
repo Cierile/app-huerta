@@ -1,0 +1,521 @@
+Actúa como un Arquitecto de Software Senior y Desarrollador Full Stack experto en Progressive Web Apps (PWA), Supabase y Netlify.
+
+Quiero desarrollar una aplicación web instalable (PWA), responsive, moderna y preparada para producción.
+
+La aplicación deberá poder instalarse en Android, iPhone, Windows y Mac.
+
+Toda la persistencia deberá realizarse en Supabase.
+
+La autenticación deberá utilizar Supabase Auth.
+
+El hosting deberá estar preparado para Netlify.
+
+El código debe seguir buenas prácticas, ser modular, reutilizable, escalable y bien documentado.
+
+Quiero que desarrolles la aplicación completa.
+
+Antes de comenzar cada módulo, explica brevemente qué estás construyendo y luego genera el código correspondiente.
+
+Toda la interfaz debe estar en español.
+
+Utilizar una estética moderna, minimalista y profesional, con una paleta de verdes relacionada con naturaleza y productos frescos.
+
+La interfaz debe ser completamente responsive.
+
+Módulos
+1. Inicio
+
+Pantalla inicial con dos botones grandes:
+
+Iniciar sesión
+Registrarme
+2. Registro
+
+Formulario con:
+
+Nombre
+Apellido
+Dirección
+Teléfono
+Mail
+Usuario
+Contraseña
+Confirmar contraseña
+
+Al finalizar debe crearse automáticamente un usuario con rol Cliente.
+
+3. Login
+
+Pantalla con
+
+Usuario
+
+Contraseña
+
+Botón Iniciar sesión
+
+Enlace
+
+"¿Olvidaste tu contraseña? Hacé clic aquí"
+
+Implementar recuperación mediante correo electrónico usando Supabase Auth.
+
+4. Gestión de usuarios
+
+Roles
+
+Administrador
+
+Empleado
+
+Cliente
+
+Campos
+
+Nombre
+
+Apellido
+
+Usuario
+
+Contraseña
+
+Mail
+
+Teléfono
+
+Dirección
+
+Activo
+
+Rol
+
+El administrador puede
+
+Crear
+
+Editar
+
+Eliminar
+
+Activar
+
+Inactivar
+
+Cambiar rol
+
+Restablecer contraseña
+
+Los empleados sólo pueden editar su propio perfil.
+
+Los clientes sólo pueden editar sus datos personales.
+
+5. Maestro de Productos
+
+Campos
+
+Código
+
+Nombre
+
+Descripción
+
+Categoría
+
+Precio
+
+Comisión %
+
+Imagen
+
+Activo
+
+Controla Stock
+
+Stock Actual
+
+Stock Mínimo
+
+Acciones
+
+Crear
+
+Editar
+
+Eliminar
+
+Activar
+
+Inactivar
+
+Duplicar
+
+Buscar
+
+Filtrar
+
+Ordenar
+
+Registrar historial de cambios.
+
+6. Combos
+
+Permitir crear productos tipo Combo.
+
+Cada combo podrá contener múltiples productos con cantidades.
+
+El precio podrá ser:
+
+Calculado automáticamente
+
+o
+
+Ingresado manualmente.
+
+7. Pedidos
+
+Estados
+
+Nuevo
+
+En preparación
+
+Listo para retirar
+
+Entregado
+
+Cancelado
+
+Cada pedido tendrá
+
+Cliente
+
+Fecha
+
+Hora
+
+Estado
+
+Observaciones generales
+
+Detalle de productos
+
+Cantidad
+
+Precio
+
+Comentarios por producto
+
+Indicador de modificación
+
+Usuario que realizó la modificación
+
+Fecha de modificación
+
+Historial completo.
+
+Permisos
+
+Cliente
+
+Crear pedidos
+
+Modificar pedidos sólo mientras estén en estado Nuevo.
+
+Eliminar pedidos sólo mientras estén en estado Nuevo.
+
+Ver únicamente sus propios pedidos.
+
+Empleado
+
+Ver todos los pedidos.
+
+Modificar cantidades.
+
+Agregar comentarios.
+
+Marcar productos preparados.
+
+Cambiar estado.
+
+Cerrar pedidos.
+
+Administrador
+
+Acceso total.
+
+Productos modificados
+
+Cuando un empleado modifique una cantidad respecto del pedido original
+
+Debe quedar registrada la cantidad original.
+
+Debe resaltarse el producto con un color diferente.
+
+Debe registrarse quién realizó la modificación.
+
+Cierre del pedido
+
+Al cerrar
+
+Enviar automáticamente una notificación Push al cliente indicando
+
+"Tu pedido ya está preparado."
+
+Además enviar una notificación dentro de la aplicación.
+
+8. Liquidaciones
+
+Visible únicamente para
+
+Administrador
+
+Empleado
+
+Grilla con filtros
+
+Empleado
+
+Fecha desde
+
+Fecha hasta
+
+Estado
+
+Estados
+
+Borrador
+
+Emitida
+
+Pendiente de aceptación
+
+Pendiente de pago
+
+Finalizada
+
+Anulada
+
+Administrador
+
+Crear
+
+Editar
+
+Eliminar
+
+Sólo mientras esté en estado Emitida.
+
+Empleado
+
+Puede visualizar.
+
+Puede aceptar.
+
+Al aceptar cambia automáticamente a
+
+Pendiente de pago.
+
+Cuando el administrador registra el pago
+
+Generar automáticamente un PDF.
+
+El PDF debe incluir
+
+Datos del empleado
+
+Fecha
+
+Período
+
+Detalle de comisiones
+
+Detalle de descuentos
+
+Subtotal
+
+Total
+
+Firma del empleado
+
+Firma del administrador
+
+Número de liquidación
+
+Código QR con identificador único
+
+Al emitir el PDF cambiar estado a
+
+Finalizada.
+
+9. Maestro de Ingresos y Gastos
+
+Campos
+
+Nombre
+
+Tipo
+
+Ingreso
+
+Gasto
+
+Importe predeterminado
+
+Activo
+
+Descripción
+
+Acciones
+
+Crear
+
+Editar
+
+Eliminar
+
+Activar
+
+Inactivar
+
+Buscar
+
+Filtrar
+
+10. Movimientos
+
+Registrar
+
+Fecha
+
+Tipo
+
+Ingreso
+
+Gasto
+
+Concepto
+
+Importe
+
+Observaciones
+
+Usuario
+
+Los conceptos deberán seleccionarse desde el maestro de Ingresos y Gastos.
+
+11. Dashboard
+
+Administrador
+
+Pedidos pendientes
+
+Pedidos en preparación
+
+Pedidos listos
+
+Ventas del día
+
+Ventas del mes
+
+Comisiones pendientes
+
+Ingresos
+
+Gastos
+
+Empleado
+
+Pedidos asignados
+
+Pedidos pendientes
+
+Comisiones acumuladas
+
+Cliente
+
+Mis pedidos
+
+Estado del pedido actual
+
+Últimos pedidos
+
+12. Reportes
+
+Administrador
+
+Ventas por período
+
+Ventas por producto
+
+Ventas por cliente
+
+Comisiones
+
+Ingresos
+
+Gastos
+
+Rentabilidad
+
+Productos más vendidos
+
+Clientes con más compras
+
+Exportar a Excel y PDF.
+
+13. Auditoría
+
+Registrar automáticamente
+
+Usuario
+
+Fecha
+
+Hora
+
+Acción
+
+Entidad modificada
+
+Valor anterior
+
+Valor nuevo
+
+Nunca eliminar registros de auditoría.
+
+14. Base de datos
+
+Diseñar una base de datos completamente normalizada utilizando Supabase con claves primarias, claves foráneas, restricciones de integridad, índices y relaciones.
+
+Crear todas las tablas necesarias, incluyendo como mínimo:
+
+usuarios
+roles
+productos
+categorías
+combos
+combo_detalle
+pedidos
+pedido_detalle
+historial_pedidos
+liquidaciones
+liquidacion_items
+ingresos_gastos
+movimientos
+auditoria
+notificaciones
+
+Aplicar Row Level Security (RLS) en todas las tablas para que cada usuario solo pueda acceder a la información permitida por su rol.
+
+15. Tecnologías
+
+Utilizar:
+
+PWA con soporte offline básico.
+Supabase (base de datos, autenticación y almacenamiento de imágenes).
+Netlify para despliegue.
+Componentes modernos y reutilizables.
+Validaciones completas en frontend y backend.
+Diseño responsive para móviles, tablets y escritorio.
+Tema visual profesional con predominio de tonos verdes y excelente experiencia de usuario.
